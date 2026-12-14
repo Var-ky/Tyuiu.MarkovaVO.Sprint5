@@ -8,7 +8,7 @@ namespace Tyuiu.MarkovaVO.Sprint5.Task0.V29.Test
         [TestMethod]
         public void TestMethod1()
         {
-            string path = @"C:\Users\user\source\repos\Tyuiu.MarkovaVO.Sprint5\Tyuiu.MarkovaVO.Sprint5.Task0.V29\bin\Debug\OutPutFileTask0.txt";
+            string path = @"C:\Users\user\source\repos\Tyuiu.MarkovaVO.Sprint5\Tyuiu.MarkovaVO.Sprint5.Task0.V29\bin\Debug\OutPutFileTask0.txt.txt";
             FileInfo fileInfo = new FileInfo(path);
             bool fileExists = fileInfo.Exists;
             bool wait = true;
