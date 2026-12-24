@@ -20,11 +20,13 @@
     <Project Path="Tyuiu.MarkovaVO.Sprint5.Task3.V4/Tyuiu.MarkovaVO.Sprint5.Task3.V4.csproj" Id="323cd965-31bb-4b19-ae7b-88ee31928f03" />
   </Folder>
   <Folder Name="/Task4/">
-    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task4.V8.Lib/Tyuiu.MarkovaVO.Sprint4.Task4.V8.Lib.csproj" Id="99dcfaed-8aff-4b14-bd75-b0a3abd28960" />
-    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task4.V8.Test/Tyuiu.MarkovaVO.Sprint4.Task4.V8.Test.csproj" Id="d5ddf2ef-c33e-4199-a2d3-de811c3dce00" />
-    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task4.V8/Tyuiu.MarkovaVO.Sprint4.Task4.V8.csproj" Id="b36e8ca3-bf92-4e53-a8f1-b706f5abb331" />
+    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task4.V8.Lib/Tyuiu.MarkovaVO.Sprint5.Task4.V8.Lib.csproj" Id="99dcfaed-8aff-4b14-bd75-b0a3abd28960" />
+    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task4.V8.Test/Tyuiu.MarkovaVO.Sprint5.Task4.V8.Test.csproj" Id="d5ddf2ef-c33e-4199-a2d3-de811c3dce00" />
+    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task4.V8/Tyuiu.MarkovaVO.Sprint5.Task4.V8.csproj" Id="b36e8ca3-bf92-4e53-a8f1-b706f5abb331" />
   </Folder>
-  <Folder Name="/Task5/" />
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task5.V29/Tyuiu.MarkovaVO.Sprint5.Task5.V29.csproj" Id="fe04fce1-b1a2-49e8-9778-46b37aa1a2f9" />
+  </Folder>
   <Folder Name="/Task6/" />
   <Folder Name="/Task7/" />
 </Solution>

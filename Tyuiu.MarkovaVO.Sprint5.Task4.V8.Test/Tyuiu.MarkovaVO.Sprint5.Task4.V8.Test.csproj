@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.MarkovaVO.Sprint5.Task4.V8.Lib\Tyuiu.MarkovaVO.Sprint4.Task4.V8.Lib.csproj" />
+    <ProjectReference Include="..\Tyuiu.MarkovaVO.Sprint5.Task4.V8.Lib\Tyuiu.MarkovaVO.Sprint5.Task4.V8.Lib.csproj" />
   </ItemGroup>
 
   <ItemGroup>

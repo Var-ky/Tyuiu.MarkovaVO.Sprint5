@@ -7,8 +7,4 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.MarkovaVO.Sprint5.Task4.V8.Lib\Tyuiu.MarkovaVO.Sprint4.Task4.V8.Lib.csproj" />
-  </ItemGroup>
-
 </Project>
