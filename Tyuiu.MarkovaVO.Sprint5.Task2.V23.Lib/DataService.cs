@@ -6,7 +6,7 @@ namespace Tyuiu.MarkovaVO.Sprint5.Task2.V23.Lib
     {
         public string SaveToFileTextData(int[,] matrix)
         {
-            string path = Path.Combine(new string[] { Path.GetTempPath(), "OutPutFileTask0.txt" });
+            string path = Path.Combine(new string[] { Path.GetTempPath(), "OutPutFileTask2.txt" });
             FileInfo fileInfo = new FileInfo(path);
             bool fileExists = fileInfo.Exists;
 

@@ -14,4 +14,9 @@
     <Project Path="Tyuiu.MarkovaVO.Sprint5.Task2.V23.Test/Tyuiu.MarkovaVO.Sprint5.Task2.V23.Test.csproj" Id="d599eb0e-db59-410e-9fdf-a2193e8ce8b8" />
     <Project Path="Tyuiu.MarkovaVO.Sprint5.Task2.V23/Tyuiu.MarkovaVO.Sprint5.Task2.V23.csproj" Id="f2aa7545-1e63-42e1-a59b-7a90a36463ae" />
   </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task3.V4.Lib/Tyuiu.MarkovaVO.Sprint5.Task3.V4.Lib.csproj" Id="70af37be-57b2-46b5-87d9-1c7196662260" />
+    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task3.V4.Test/Tyuiu.MarkovaVO.Sprint5.Task3.V4.Test.csproj" Id="2165b1e4-a107-4ac6-bd07-80b6fd5ca3d5" />
+    <Project Path="Tyuiu.MarkovaVO.Sprint5.Task3.V4/Tyuiu.MarkovaVO.Sprint5.Task3.V4.csproj" Id="323cd965-31bb-4b19-ae7b-88ee31928f03" />
+  </Folder>
 </Solution>
