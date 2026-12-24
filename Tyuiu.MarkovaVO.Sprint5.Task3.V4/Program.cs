@@ -24,7 +24,7 @@ namespace Tyuiu.MarkovaVO.Sprint5.Task3.V4
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                            *");
             Console.WriteLine("*******************************************************************************");
 
-            double x = 3;
+            int x = 3;
 
             Console.WriteLine("x = " + x);
 

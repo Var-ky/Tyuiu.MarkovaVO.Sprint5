@@ -16,7 +16,7 @@ namespace Tyuiu.MarkovaVO.Sprint5.Task3.V4.Lib
                 File.Delete(path);
             }
 
-            double res = Math.Log((x+1)/(x+2));
+            double res = Math.Log((x+1.0)/(x+2.0));
             res = Math.Round(res, 3);
             using (BinaryWriter writer = new BinaryWriter(File.Open(path, FileMode.OpenOrCreate), Encoding.UTF8))
             {
