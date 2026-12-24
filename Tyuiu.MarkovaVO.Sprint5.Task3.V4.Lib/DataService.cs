@@ -6,7 +6,7 @@ namespace Tyuiu.MarkovaVO.Sprint5.Task3.V4.Lib
     {
         public string SaveToFileTextData(int x)
         {
-            string path = Path.Combine(new string[] { Path.GetTempPath(), "OutPutFileTask3.bin" });
+            string path = Path.Combine(new string[] { @"C:\DataSprint5", "OutPutFileTask3.bin" });
 
             FileInfo fileInfo = new FileInfo(path);
             bool fileExists = fileInfo.Exists;
