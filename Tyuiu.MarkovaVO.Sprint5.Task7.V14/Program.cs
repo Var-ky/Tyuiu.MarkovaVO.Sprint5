@@ -11,20 +11,20 @@ namespace Tyuiu.MarkovaVO.Sprint5.Task7.V14
             Console.WriteLine("*******************************************************************************");
             Console.WriteLine("* Спринт #5                                                                   *");
             Console.WriteLine("* Тема: Потоковый метод записи данных в бинарный файл.                        *");
-            Console.WriteLine("* Задание #3                                                                  *");
-            Console.WriteLine("* Вариант #4                                                                  *");
+            Console.WriteLine("* Задание #7                                                                 *");
+            Console.WriteLine("* Вариант #14                                                                 *");
             Console.WriteLine("* Выполнила: Маркова Варвара Олеговна | ПИНб-26-1                             *");
             Console.WriteLine("*******************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                    *");
-            Console.WriteLine("* Дана функция y = ln ((x+1)/(x+2)) вычислить его значение при x = 3,         *");
-            Console.WriteLine("* результат сохранить в бинарный файл OutPutFileTask3.bin и вывести на        *");
-            Console.WriteLine("* консоль. Округлить до трёх знаков после запятой.                            *");
-            Console.WriteLine("*                                                                             *");
+            Console.WriteLine("* Дан файл С:\\DataSprint5\\InPutDataFileTask7V14.txt (файл взять из архива   *");
+            Console.WriteLine("* согласно вашему варианту. Создать папку в ручную С:\\DataSprint5\\ и        *");
+            Console.WriteLine("* скопировать в неё файл) в котором есть набор символьных данных. Заменить    *");
+            Console.WriteLine("* все строчные латинские буквы на заглавные.Полученный результат сохранить в файл OutPutDataFileTask7V14.txt. *");
             Console.WriteLine("*******************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                            *");
             Console.WriteLine("*******************************************************************************");
 
-            string path = Path.Combine(new string[] { @"C:\DataSprint5", "InPutDataFileTask4V8.txt" });
+            string path = Path.Combine(new string[] { @"C:\DataSprint5", "InPutDataFileTask7V14.txt" });
 
             Console.WriteLine("Данные находятся в файле " + path);
 
@@ -32,7 +32,7 @@ namespace Tyuiu.MarkovaVO.Sprint5.Task7.V14
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                                  *");
             Console.WriteLine("*******************************************************************************");
 
-            double res = ds.LoadFromDataFile(path);
+            string res = ds.LoadDataAndSave(path);
 
             Console.WriteLine(res);
             Console.ReadKey();

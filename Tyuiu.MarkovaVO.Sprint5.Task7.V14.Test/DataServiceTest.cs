@@ -8,7 +8,7 @@ namespace Tyuiu.MarkovaVO.Sprint5.Task7.V14.Test
         [TestMethod]
         public void TestMethod1()
         {
-            string path = @"С:\DataSprint5\InPutDataFileTask7V14.txt";
+            string path = @"C:\DataSprint5\InPutDataFileTask7V14.txt";
             FileInfo fileInfo = new FileInfo(path);
             bool fileExists = fileInfo.Exists;
             bool wait = true;
