@@ -24,7 +24,7 @@ namespace Tyuiu.MarkovaVO.Sprint5.Task6.V28
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                            *");
             Console.WriteLine("*******************************************************************************");
 
-            string path = Path.Combine(new string[] { @"C:\DataSprint5", "InPutDataFileTask4V8.txt" });
+            string path = @"C:\DataSprint5\InPutDataFileTask6V28.txt";
 
             Console.WriteLine("Данные находятся в файле " + path);
 
